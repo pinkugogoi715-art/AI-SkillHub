@@ -1,0 +1,27 @@
+{
+  "name": "AI SkillHub — Learn, Sell, Earn",
+  "short_name": "AI SkillHub",
+  "description": "Invite-only AI training academy with a 2-tier partner program. Learn AI, share your access code, earn on every sale.",
+  "id": "./?source=pwa",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#06070f",
+  "theme_color": "#06070f",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["education", "business", "finance"],
+  "icons": [
+    { "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My wallet", "short_name": "Wallet", "url": "./#/app/wallet", "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Access codes", "short_name": "Codes", "url": "./#/app/codes", "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Admin console", "short_name": "Admin", "url": "./#/admin", "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ],
+  "prefer_related_applications": false
+}

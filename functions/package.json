@@ -1,0 +1,19 @@
+{
+  "name": "aiskillhub-functions",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "sync-domain": "node sync-domain.mjs",
+    "serve": "firebase emulators:start --only functions,firestore,auth",
+    "logs": "firebase functions:log",
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.1.0"
+  }
+}
